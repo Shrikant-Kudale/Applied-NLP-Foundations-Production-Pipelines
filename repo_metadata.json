@@ -1,0 +1,235 @@
+{
+  "name": "Applied-NLP-Foundations-Production-Pipelines",
+  "description": "15-day applied NLP sprint from subword tokenization and classical lexical models to spaCy, Hugging Face Transformers, semantic search, domain NLP, ONNX serving and a multilingual ticket-triage capstone.",
+  "topics": [
+    "nlp",
+    "spacy",
+    "huggingface",
+    "transformers",
+    "sentence-transformers",
+    "bm25",
+    "word2vec",
+    "fasttext",
+    "bertopic",
+    "ner",
+    "summarization",
+    "machine-translation",
+    "onnx",
+    "fastapi",
+    "text-mining"
+  ],
+  "target_month": "2026-11",
+  "date_range": {
+    "start": "2026-11-01",
+    "end": "2026-11-15"
+  },
+  "author": {
+    "name": "Shrikant Kudale",
+    "github": "Shrikant-Kudale",
+    "email": "shrikant.kudale05@gmail.com"
+  },
+  "root_files": [
+    ".gitignore",
+    "README.md",
+    "repo_metadata.json",
+    "backdate_commit_pipeline.py",
+    "requirements.txt"
+  ],
+  "days": {
+    "Day-01": {
+      "date": "2026-11-01",
+      "topic": "Text Normalization, Unicode Hygiene & Subword Tokenization",
+      "files": [
+        "Day-01/README.md",
+        "Day-01/data/raw_texts.jsonl",
+        "Day-01/hf_tokenizers_train.py",
+        "Day-01/metadata.json",
+        "Day-01/normalize.py",
+        "Day-01/subword_scratch.py",
+        "Day-01/tokenizer_config.yml"
+      ]
+    },
+    "Day-02": {
+      "date": "2026-11-02",
+      "topic": "Lexical Representations: Bag-of-Words, TF-IDF & BM25 Ranking",
+      "files": [
+        "Day-02/README.md",
+        "Day-02/data/kb_articles.jsonl",
+        "Day-02/data/queries.jsonl",
+        "Day-02/lexical_scratch.py",
+        "Day-02/metadata.json",
+        "Day-02/search_config.yml",
+        "Day-02/sklearn_search.py"
+      ]
+    },
+    "Day-03": {
+      "date": "2026-11-03",
+      "topic": "Static & Subword Word Embeddings: Word2Vec, GloVe & FastText",
+      "files": [
+        "Day-03/README.md",
+        "Day-03/data/corpus.jsonl",
+        "Day-03/embedding_config.yml",
+        "Day-03/fasttext_gensim.py",
+        "Day-03/metadata.json",
+        "Day-03/sgns_scratch.py"
+      ]
+    },
+    "Day-04": {
+      "date": "2026-11-04",
+      "topic": "Linguistic Pipelines with spaCy: POS, Dependency Parsing & Rule Matchers",
+      "files": [
+        "Day-04/README.md",
+        "Day-04/clause_patterns.json",
+        "Day-04/data/contracts.jsonl",
+        "Day-04/metadata.json",
+        "Day-04/pipeline_config.yml",
+        "Day-04/spacy_clause_pipeline.py"
+      ]
+    },
+    "Day-05": {
+      "date": "2026-11-05",
+      "topic": "Topic Modeling & Unsupervised Clustering: LDA, NMF & BERTopic",
+      "files": [
+        "Day-05/README.md",
+        "Day-05/bertopic_pipeline.py",
+        "Day-05/data/tickets.jsonl",
+        "Day-05/lda_nmf_topics.py",
+        "Day-05/metadata.json",
+        "Day-05/topic_config.yml"
+      ]
+    },
+    "Day-06": {
+      "date": "2026-11-06",
+      "topic": "Text Classification & Aspect-Based Sentiment Analysis",
+      "files": [
+        "Day-06/README.md",
+        "Day-06/aspect_sentiment.py",
+        "Day-06/baseline_classifier.py",
+        "Day-06/classifier_config.yml",
+        "Day-06/data/intents.jsonl",
+        "Day-06/data/reviews.jsonl",
+        "Day-06/metadata.json",
+        "Day-06/transformer_finetune.py"
+      ]
+    },
+    "Day-07": {
+      "date": "2026-11-07",
+      "topic": "Named Entity Recognition & Relation Extraction",
+      "files": [
+        "Day-07/README.md",
+        "Day-07/bio_schemes.py",
+        "Day-07/data/ner_samples.jsonl",
+        "Day-07/hybrid_ner.py",
+        "Day-07/metadata.json",
+        "Day-07/ner_config.yml",
+        "Day-07/relation_extraction.py"
+      ]
+    },
+    "Day-08": {
+      "date": "2026-11-08",
+      "topic": "Contextual Embeddings, Sentence-Transformers & Semantic Search",
+      "files": [
+        "Day-08/README.md",
+        "Day-08/data/corpus.jsonl",
+        "Day-08/dedup_cluster.py",
+        "Day-08/metadata.json",
+        "Day-08/search_config.yml",
+        "Day-08/semantic_search.py"
+      ]
+    },
+    "Day-09": {
+      "date": "2026-11-09",
+      "topic": "Extractive & Abstractive Summarization Pipelines",
+      "files": [
+        "Day-09/README.md",
+        "Day-09/abstractive_pipeline.py",
+        "Day-09/data/articles.jsonl",
+        "Day-09/evaluate_summaries.py",
+        "Day-09/metadata.json",
+        "Day-09/summarization_config.yml",
+        "Day-09/textrank_extractive.py"
+      ]
+    },
+    "Day-10": {
+      "date": "2026-11-10",
+      "topic": "Neural Machine Translation & Multilingual NLP (Indic & Global)",
+      "files": [
+        "Day-10/README.md",
+        "Day-10/data/mt_eval.jsonl",
+        "Day-10/data/multilingual.jsonl",
+        "Day-10/langid_translit.py",
+        "Day-10/metadata.json",
+        "Day-10/mt_eval.py",
+        "Day-10/nmt_config.yml",
+        "Day-10/nmt_pipeline.py"
+      ]
+    },
+    "Day-11": {
+      "date": "2026-11-11",
+      "topic": "Extractive Question Answering & Machine Reading Comprehension",
+      "files": [
+        "Day-11/README.md",
+        "Day-11/data/squad_style.jsonl",
+        "Day-11/metadata.json",
+        "Day-11/qa_config.yml",
+        "Day-11/qa_inference.py",
+        "Day-11/qa_windows.py"
+      ]
+    },
+    "Day-12": {
+      "date": "2026-11-12",
+      "topic": "Information Extraction & Structured Schema Parsing",
+      "files": [
+        "Day-12/README.md",
+        "Day-12/data/documents.jsonl",
+        "Day-12/extraction_config.yml",
+        "Day-12/extractor.py",
+        "Day-12/metadata.json",
+        "Day-12/schemas.py"
+      ]
+    },
+    "Day-13": {
+      "date": "2026-11-13",
+      "topic": "Domain-Specific NLP: Clinical, Legal & Financial Text Mining",
+      "files": [
+        "Day-13/README.md",
+        "Day-13/clinical_negation.py",
+        "Day-13/data/samples.jsonl",
+        "Day-13/domain_config.yml",
+        "Day-13/financial_sentiment.py",
+        "Day-13/legal_clauses.py",
+        "Day-13/metadata.json",
+        "Day-13/pii_redaction.py"
+      ]
+    },
+    "Day-14": {
+      "date": "2026-11-14",
+      "topic": "Low-Latency Production NLP: ONNX Export, INT8 Quantization & FastAPI",
+      "files": [
+        "Day-14/README.md",
+        "Day-14/data/benchmark_texts.jsonl",
+        "Day-14/export_onnx.py",
+        "Day-14/load_test.py",
+        "Day-14/metadata.json",
+        "Day-14/quantize.py",
+        "Day-14/server.py",
+        "Day-14/serving_config.yml"
+      ]
+    },
+    "Day-15": {
+      "date": "2026-11-15",
+      "topic": "End-to-End Capstone: Multilingual Customer Intelligence & Ticket Triage Engine",
+      "files": [
+        "Day-15/README.md",
+        "Day-15/api.py",
+        "Day-15/data/sample_tickets.jsonl",
+        "Day-15/metadata.json",
+        "Day-15/requirements.txt",
+        "Day-15/triage/__init__.py",
+        "Day-15/triage/components.py",
+        "Day-15/triage/engine.py",
+        "Day-15/triage_config.yml"
+      ]
+    }
+  }
+}
