@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+models/
+*.onnx
+*.bin
+*.safetensors
+.ipynb_checkpoints/
+.DS_Store
