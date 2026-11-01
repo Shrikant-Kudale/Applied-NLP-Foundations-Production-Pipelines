@@ -1,0 +1,8 @@
+vocab_size: 400
+special_tokens: ["[PAD]", "[UNK]", "[CLS]", "[SEP]", "[MASK]"]
+normalization:
+  unicode_form: NFKC
+  strip_zero_width: true
+  preserve_patterns: [dosage, currency, percent, icd10, ticker]
+evaluation:
+  metrics: [fertility, oov_rate, compression_ratio]
