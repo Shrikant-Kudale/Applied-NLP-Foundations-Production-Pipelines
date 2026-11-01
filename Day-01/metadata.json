@@ -1,0 +1,16 @@
+{
+  "day": 1,
+  "date": "2026-11-01",
+  "topic": "Text Normalization, Unicode Hygiene & Subword Tokenization",
+  "commit_messages": [
+    "Scaffold Day-01 folder with tokenizer config and raw noisy corpus",
+    "Add NFKC normalization with zero-width and control character stripping",
+    "Protect dosage, currency, percent and ICD-10 spans during cleaning",
+    "Implement byte-pair encoding trainer and merge-replay encoder from scratch",
+    "Add WordPiece likelihood-scored merges with greedy longest-match encoding",
+    "Implement Unigram LM tokenizer with EM and Viterbi segmentation",
+    "Train BPE, WordPiece and Unigram tokenizers with Hugging Face tokenizers",
+    "Add fertility and compression diagnostics to tokenizer comparison",
+    "Write Day-01 README with subword math and trade-off table"
+  ]
+}
