@@ -1,0 +1,16 @@
+{
+  "day": 2,
+  "date": "2026-11-02",
+  "topic": "Lexical Representations: Bag-of-Words, TF-IDF & BM25 Ranking",
+  "commit_messages": [
+    "Create Day-02 knowledge-base corpus and query set",
+    "Implement bag-of-words tokenization with stopword filtering",
+    "Add sublinear TF and smoothed IDF vectorizer from scratch",
+    "Implement Okapi BM25 scoring with k1 and b parameters",
+    "Build scikit-learn sparse search index with cosine ranking",
+    "Add character n-gram index for typo-tolerant retrieval",
+    "Implement reciprocal rank fusion across word and char rankings",
+    "Add search_config.yml with vectorizer and BM25 settings",
+    "Document lexical ranking math and latency trade-offs in Day-02 README"
+  ]
+}
