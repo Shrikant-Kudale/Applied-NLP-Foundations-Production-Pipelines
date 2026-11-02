@@ -1,0 +1,6 @@
+{"qid": "q-1", "query": "forgot password reset"}
+{"qid": "q-2", "query": "payment declined card"}
+{"qid": "q-3", "query": "HTTP 429 too many requests"}
+{"qid": "q-4", "query": "download invoice pdf"}
+{"qid": "q-5", "query": "enable 2FA authenticator"}
+{"qid": "q-6", "query": "webhook not delivering"}
