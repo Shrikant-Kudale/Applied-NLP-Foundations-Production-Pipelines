@@ -1,0 +1,18 @@
+word_vectorizer:
+  sublinear_tf: true
+  ngram_range: [1, 2]
+  min_df: 1
+  max_df: 0.9
+  stop_words: english
+  norm: l2
+char_vectorizer:
+  analyzer: char_wb
+  ngram_range: [3, 5]
+  sublinear_tf: true
+bm25:
+  k1: 1.5
+  b: 0.75
+retrieval:
+  top_k: 5
+  fusion: reciprocal_rank
+  rrf_k: 60
