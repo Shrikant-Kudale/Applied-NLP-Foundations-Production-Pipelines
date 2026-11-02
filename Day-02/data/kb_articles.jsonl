@@ -1,0 +1,10 @@
+{"id": "kb-001", "text": "How to reset your account password using the self-service portal and email verification link."}
+{"id": "kb-002", "text": "Troubleshooting failed payment transactions: card declined, insufficient funds, and gateway timeout errors."}
+{"id": "kb-003", "text": "Configuring single sign-on SAML integration with Okta and Azure Active Directory for enterprise tenants."}
+{"id": "kb-004", "text": "Refund policy: refunds are processed within five to seven business days after approval by the billing team."}
+{"id": "kb-005", "text": "API rate limiting returns HTTP 429; use exponential backoff and respect the Retry-After header."}
+{"id": "kb-006", "text": "Data retention policy for customer records, GDPR deletion requests, and audit log export procedures."}
+{"id": "kb-007", "text": "Mobile app crashes on launch after update: clear cache, reinstall, and send diagnostic logs to support."}
+{"id": "kb-008", "text": "Invoice generation, tax identification numbers, and downloading billing statements in PDF format."}
+{"id": "kb-009", "text": "Setting up two-factor authentication with authenticator apps and recovery codes."}
+{"id": "kb-010", "text": "Webhook delivery failures: verify endpoint TLS certificate, signature header, and retry schedule."}
