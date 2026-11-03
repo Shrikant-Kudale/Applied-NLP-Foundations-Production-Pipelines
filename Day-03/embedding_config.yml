@@ -1,0 +1,13 @@
+negative: 10
+common:
+  vector_size: 100
+  window: 5
+  min_count: 1
+  workers: 4
+  epochs: 50
+  seed: 42
+fasttext:
+  min_n: 3
+  max_n: 6
+glove:
+  note: "GloVe objective J = sum f(X_ij)(w_i.w~_j + b_i + b~_j - log X_ij)^2 ; load pretrained vectors via gensim.downloader 'glove-wiki-gigaword-100'"
