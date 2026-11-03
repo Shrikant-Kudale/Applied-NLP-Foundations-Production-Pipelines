@@ -1,0 +1,16 @@
+{
+  "day": 3,
+  "date": "2026-11-03",
+  "topic": "Static & Subword Word Embeddings: Word2Vec, GloVe & FastText",
+  "commit_messages": [
+    "Add Day-03 domain corpus for medical and finance vocabulary",
+    "Implement skip-gram vocabulary and unigram noise distribution",
+    "Add negative sampling gradient updates in NumPy",
+    "Add nearest-neighbour similarity helper for trained vectors",
+    "Train Gensim Word2Vec and FastText with shared hyperparameters",
+    "Add character n-gram extraction for OOV recovery",
+    "Evaluate misspelling neighbours with FastText subword vectors",
+    "Add embedding_config.yml including GloVe objective notes",
+    "Write Day-03 README covering SGNS, GloVe and FastText math"
+  ]
+}
