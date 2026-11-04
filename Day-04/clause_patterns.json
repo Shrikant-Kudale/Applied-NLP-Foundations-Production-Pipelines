@@ -1,0 +1,33 @@
+{
+  "token_patterns": {
+    "PAYMENT_TERM": [
+      [{"LOWER": "net"}, {"IS_DIGIT": true}],
+      [{"LOWER": "within"}, {"IS_DIGIT": true}, {"LOWER": {"IN": ["days", "business"]}}]
+    ],
+    "GOVERNING_LAW": [
+      [{"LOWER": "governed"}, {"LOWER": "by"}, {"LOWER": "the"}, {"LOWER": "laws"}, {"LOWER": "of"}, {"POS": "PROPN", "OP": "+"}]
+    ],
+    "TERMINATION_NOTICE": [
+      [{"LOWER": {"IN": ["terminate", "terminated", "termination"]}}, {"OP": "{0,6}"}, {"IS_DIGIT": true}, {"LOWER": {"IN": ["days", "day"]}}]
+    ],
+    "LIABILITY_CAP": [
+      [{"LOWER": "liability"}, {"OP": "{0,5}"}, {"LOWER": "shall"}, {"LOWER": "not"}, {"LOWER": "exceed"}, {"ENT_TYPE": "MONEY", "OP": "+"}]
+    ]
+  },
+  "dependency_patterns": {
+    "OBLIGATION": [
+      [
+        {"RIGHT_ID": "modal", "RIGHT_ATTRS": {"LOWER": {"IN": ["shall", "must", "will"]}}},
+        {"LEFT_ID": "modal", "REL_OP": "<", "RIGHT_ID": "verb", "RIGHT_ATTRS": {"POS": "VERB"}},
+        {"LEFT_ID": "verb", "REL_OP": ">", "RIGHT_ID": "subject", "RIGHT_ATTRS": {"DEP": "nsubj"}}
+      ]
+    ],
+    "PAYMENT_OBLIGATION": [
+      [
+        {"RIGHT_ID": "verb", "RIGHT_ATTRS": {"LEMMA": {"IN": ["pay", "remit", "reimburse"]}}},
+        {"LEFT_ID": "verb", "REL_OP": ">", "RIGHT_ID": "payer", "RIGHT_ATTRS": {"DEP": "nsubj"}},
+        {"LEFT_ID": "verb", "REL_OP": ">", "RIGHT_ID": "amount", "RIGHT_ATTRS": {"DEP": {"IN": ["dobj", "obj"]}}}
+      ]
+    ]
+  }
+}
