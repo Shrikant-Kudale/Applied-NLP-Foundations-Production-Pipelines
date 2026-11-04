@@ -1,0 +1,16 @@
+{
+  "day": 4,
+  "date": "2026-11-04",
+  "topic": "Linguistic Pipelines with spaCy: POS, Dependency Parsing & Rule Matchers",
+  "commit_messages": [
+    "Add Day-04 contract and invoice sample documents",
+    "Define token and dependency clause patterns in clause_patterns.json",
+    "Add sentence_hygiene component to merge section references",
+    "Implement clause_extractor component using Matcher",
+    "Add DependencyMatcher patterns for obligations and payments",
+    "Add invoice field extraction from entities and context",
+    "Add batched nlp.pipe processing entry point",
+    "Add pipeline_config.yml with component order and batch size",
+    "Write Day-04 README on parsing, matchers and CPU throughput"
+  ]
+}
