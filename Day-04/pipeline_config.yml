@@ -1,0 +1,9 @@
+spacy:
+  model: en_core_web_sm
+  disable: [lemmatizer]
+  batch_size: 64
+  n_process: 1
+components:
+  - sentence_hygiene
+  - clause_extractor
+patterns_file: clause_patterns.json
