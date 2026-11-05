@@ -1,0 +1,16 @@
+{"ticket_id": "T-0001", "text": "I was charged twice for my subscription this month and need a refund.", "weak_label": "billing"}
+{"ticket_id": "T-0002", "text": "Invoice shows wrong tax amount; please issue a corrected billing statement.", "weak_label": "billing"}
+{"ticket_id": "T-0003", "text": "Refund still pending after seven days, card statement shows duplicate charge.", "weak_label": "billing"}
+{"ticket_id": "T-0004", "text": "Unable to download invoice pdf from the billing portal, page shows an error.", "weak_label": "billing"}
+{"ticket_id": "T-0005", "text": "Cannot log in after password reset; verification email never arrives.", "weak_label": "login"}
+{"ticket_id": "T-0006", "text": "Two-factor authentication code is rejected every time I sign in.", "weak_label": "login"}
+{"ticket_id": "T-0007", "text": "Account locked after failed login attempts, need access restored today.", "weak_label": "login"}
+{"ticket_id": "T-0008", "text": "Single sign-on redirect loops back to the login page for all our staff.", "weak_label": "login"}
+{"ticket_id": "T-0009", "text": "The dashboard is extremely slow to load during business hours.", "weak_label": "performance"}
+{"ticket_id": "T-0010", "text": "API responses time out under heavy load and requests take over thirty seconds.", "weak_label": "performance"}
+{"ticket_id": "T-0011", "text": "Mobile app crashes on launch and freezes when opening reports.", "weak_label": "performance"}
+{"ticket_id": "T-0012", "text": "Search results take minutes to appear, the application feels very slow.", "weak_label": "performance"}
+{"ticket_id": "T-0013", "text": "My order has not arrived and the tracking page has not updated for a week.", "weak_label": "shipping"}
+{"ticket_id": "T-0014", "text": "Package delivered to the wrong address, courier cannot locate the parcel.", "weak_label": "shipping"}
+{"ticket_id": "T-0015", "text": "Shipment delayed at customs, need an estimated delivery date.", "weak_label": "shipping"}
+{"ticket_id": "T-0016", "text": "Received a damaged item and want a replacement shipped quickly.", "weak_label": "shipping"}
