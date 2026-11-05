@@ -1,3 +1,4 @@
 # Day-05 Changelog
 
 - 2026-11-05T18:25:53+05:30: Add topic_config.yml with embedding and clustering parameters
+- 2026-11-05T19:04:15+05:30: Document coherence and c-TF-IDF math in Day-05 README
