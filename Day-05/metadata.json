@@ -1,0 +1,16 @@
+{
+  "day": 5,
+  "date": "2026-11-05",
+  "topic": "Topic Modeling & Unsupervised Clustering: LDA, NMF & BERTopic",
+  "commit_messages": [
+    "Add Day-05 support ticket corpus with weak labels",
+    "Implement LDA coherence sweep over topic counts",
+    "Add NMF topic extraction on TF-IDF features",
+    "Print comparable LDA and NMF topic terms",
+    "Build BERTopic pipeline with UMAP and HDBSCAN",
+    "Add class-based TF-IDF and outlier reduction",
+    "Add topic_config.yml with embedding and clustering parameters",
+    "Document coherence and c-TF-IDF math in Day-05 README",
+    "Add topic drift monitoring notes to production section"
+  ]
+}
