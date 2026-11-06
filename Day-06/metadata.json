@@ -1,0 +1,16 @@
+{
+  "day": 6,
+  "date": "2026-11-06",
+  "topic": "Text Classification & Aspect-Based Sentiment Analysis",
+  "commit_messages": [
+    "Add Day-06 multi-label intent and review datasets",
+    "Implement TF-IDF plus logistic regression multi-label baseline",
+    "Add per-label threshold tuning on validation F1",
+    "Add DeBERTa-v3 multi-label fine-tuning with HF Trainer",
+    "Add BCE-with-logits custom trainer loss and metrics",
+    "Implement clause splitting and aspect keyword extraction",
+    "Add aspect-conditioned sentiment scoring with RoBERTa",
+    "Aggregate per-aspect net sentiment scores",
+    "Write Day-06 README with baseline vs transformer latency table"
+  ]
+}
