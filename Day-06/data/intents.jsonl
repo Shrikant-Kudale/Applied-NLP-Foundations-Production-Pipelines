@@ -1,0 +1,16 @@
+{"id": "i-001", "text": "Where is my order? The tracking has not updated.", "labels": ["order_status"]}
+{"id": "i-002", "text": "I want to cancel my subscription and get a refund.", "labels": ["cancellation", "refund"]}
+{"id": "i-003", "text": "Please refund the duplicate charge on my card.", "labels": ["refund", "billing"]}
+{"id": "i-004", "text": "Update my billing address on the invoice.", "labels": ["billing", "account"]}
+{"id": "i-005", "text": "I cannot log into my account after changing the password.", "labels": ["account", "technical"]}
+{"id": "i-006", "text": "The app keeps crashing when I open the settings page.", "labels": ["technical"]}
+{"id": "i-007", "text": "Cancel my order before it ships.", "labels": ["cancellation", "order_status"]}
+{"id": "i-008", "text": "Why was I charged a late fee on my last invoice?", "labels": ["billing"]}
+{"id": "i-009", "text": "Need to change the email on my profile.", "labels": ["account"]}
+{"id": "i-010", "text": "Refund has not reached my bank account yet.", "labels": ["refund"]}
+{"id": "i-011", "text": "Delivery is late and I want to know the new arrival date.", "labels": ["order_status"]}
+{"id": "i-012", "text": "The website shows an error during checkout payment.", "labels": ["technical", "billing"]}
+{"id": "i-013", "text": "Close my account and delete all my data.", "labels": ["cancellation", "account"]}
+{"id": "i-014", "text": "Track my parcel, it was supposed to arrive yesterday.", "labels": ["order_status"]}
+{"id": "i-015", "text": "Software update failed with error code 502.", "labels": ["technical"]}
+{"id": "i-016", "text": "I was billed after cancelling, please reverse the charge.", "labels": ["billing", "cancellation", "refund"]}
