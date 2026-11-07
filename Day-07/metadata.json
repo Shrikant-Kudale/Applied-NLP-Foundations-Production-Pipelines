@@ -1,0 +1,16 @@
+{
+  "day": 7,
+  "date": "2026-11-07",
+  "topic": "Named Entity Recognition & Relation Extraction",
+  "commit_messages": [
+    "Add Day-07 news and filing NER samples",
+    "Implement span to BIO conversion utilities",
+    "Add BIO to BILOU conversion and span decoding",
+    "Add subword label alignment helper for token classification",
+    "Build spaCy EntityRuler rules for tickers, money and statute references",
+    "Integrate Hugging Face token-classification pipeline",
+    "Add rule-first entity merge policy with overlap handling",
+    "Implement dependency-based subject-predicate-object triplets",
+    "Write Day-07 README on tagging schemes and hybrid NER"
+  ]
+}
