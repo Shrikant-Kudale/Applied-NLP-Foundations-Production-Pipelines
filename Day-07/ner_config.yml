@@ -1,0 +1,11 @@
+spacy_model: en_core_web_sm
+hf_model: dslim/bert-base-NER
+aggregation_strategy: simple
+confidence_threshold: 0.80
+tagging_scheme: BILOU
+label_list: [O, B-PER, I-PER, B-ORG, I-ORG, B-LOC, I-LOC, B-MISC, I-MISC]
+training:
+  learning_rate: 5.0e-5
+  epochs: 3
+  batch_size: 16
+  label_all_subwords: false
