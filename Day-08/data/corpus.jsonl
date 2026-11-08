@@ -1,0 +1,10 @@
+{"id": "d-001", "text": "Refunds for duplicate payments are returned to the original card within seven business days."}
+{"id": "d-002", "text": "If you were charged twice, the extra amount is sent back to your card in about a week."}
+{"id": "d-003", "text": "To change your registered email address, open Profile Settings and verify the new address."}
+{"id": "d-004", "text": "You can update the email on your account from the profile page after confirming a code."}
+{"id": "d-005", "text": "Our API enforces rate limits; exceeding them returns HTTP 429 with a Retry-After header."}
+{"id": "d-006", "text": "Enterprise customers can enable SAML single sign-on through the admin console."}
+{"id": "d-007", "text": "Export your data in CSV format from the reports tab at any time."}
+{"id": "d-008", "text": "Duplicate payments get refunded to the card you used, usually within seven business days."}
+{"id": "d-009", "text": "Shipping to remote regions may take up to ten working days."}
+{"id": "d-010", "text": "Use the reports tab to download your data as a CSV file."}
