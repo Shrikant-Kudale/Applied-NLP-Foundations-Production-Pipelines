@@ -1,0 +1,12 @@
+bi_encoder: sentence-transformers/all-MiniLM-L6-v2
+cross_encoder: cross-encoder/ms-marco-MiniLM-L-6-v2
+matryoshka_model_note: "Use nomic-ai/nomic-embed-text-v1.5 or mixedbread-ai/mxbai-embed-large-v1 for true MRL training; slicing a non-MRL model degrades quality."
+mrl_dims: [768, 512, 256, 128, 64]
+retrieval:
+  candidates: 10
+  rerank_top_k: 3
+dedup:
+  cosine_threshold: 0.88
+clustering:
+  linkage: average
+  distance_threshold: 0.6
