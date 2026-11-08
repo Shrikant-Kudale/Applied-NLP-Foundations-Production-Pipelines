@@ -1,0 +1,16 @@
+{
+  "day": 8,
+  "date": "2026-11-08",
+  "topic": "Contextual Embeddings, Sentence-Transformers & Semantic Search",
+  "commit_messages": [
+    "Add Day-08 paraphrase-rich support corpus",
+    "Implement bi-encoder indexing with normalized embeddings",
+    "Add Matryoshka dimension truncation with re-normalization",
+    "Add cross-encoder re-ranking stage for top candidates",
+    "Add recall@k evaluation helper",
+    "Implement union-find semantic deduplication",
+    "Add agglomerative clustering over sentence embeddings",
+    "Add search_config.yml with model names and thresholds",
+    "Document InfoNCE and MRL math in Day-08 README"
+  ]
+}
