@@ -1,3 +1,4 @@
 # Day-08 Changelog
 
 - 2026-11-08T16:41:03+05:30: Add agglomerative clustering over sentence embeddings
+- 2026-11-08T19:09:46+05:30: Add search_config.yml with model names and thresholds
