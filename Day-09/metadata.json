@@ -1,0 +1,16 @@
+{
+  "day": 9,
+  "date": "2026-11-09",
+  "topic": "Extractive & Abstractive Summarization Pipelines",
+  "commit_messages": [
+    "Add Day-09 articles with reference summaries",
+    "Implement sentence splitting for TextRank",
+    "Add PageRank sentence graph over TF-IDF similarity",
+    "Add BART summarization pipeline wrapper",
+    "Implement sliding-window chunking with token overlap",
+    "Add recursive map-reduce summarization for long documents",
+    "Add ROUGE evaluation with stemming",
+    "Add BERTScore evaluation with baseline rescaling",
+    "Write Day-09 README with faithfulness vs fluency trade-offs"
+  ]
+}
