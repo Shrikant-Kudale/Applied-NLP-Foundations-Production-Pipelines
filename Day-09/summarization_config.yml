@@ -1,0 +1,10 @@
+model_name: facebook/bart-large-cnn
+window_tokens: 900
+stride_tokens: 100
+map_max_length: 120
+map_min_length: 30
+reduce_max_length: 160
+reduce_min_length: 50
+num_beams: 4
+evaluation:
+  metrics: [rouge1, rouge2, rougeL, bertscore_f1]
