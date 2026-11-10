@@ -1,0 +1,23 @@
+nllb_model: facebook/nllb-200-distilled-600M
+indictrans2_models:
+  indic_to_en: ai4bharat/indictrans2-indic-en-dist-200M
+  en_to_indic: ai4bharat/indictrans2-en-indic-dist-200M
+xlmr_model: xlm-roberta-base
+nllb_codes:
+  en: eng_Latn
+  hi: hin_Deva
+  mr: mar_Deva
+  bn: ben_Beng
+  ta: tam_Taml
+  te: tel_Telu
+  gu: guj_Gujr
+  kn: kan_Knda
+  ml: mal_Mlym
+  ar: arb_Arab
+  ru: rus_Cyrl
+  fr: fra_Latn
+  de: deu_Latn
+  es: spa_Latn
+decoding:
+  num_beams: 4
+  max_new_tokens: 200
