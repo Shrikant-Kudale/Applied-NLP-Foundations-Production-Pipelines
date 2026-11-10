@@ -1,0 +1,4 @@
+{"lang": "hi", "hypothesis": "My order has not arrived yet, please refund the money.", "reference": "My order has not arrived yet, please give a refund."}
+{"lang": "hi", "hypothesis": "I cannot log in to my account.", "reference": "I am unable to log into my account."}
+{"lang": "mr", "hypothesis": "I did not get my money back, please help.", "reference": "I have not received my refund, please help."}
+{"lang": "ta", "hypothesis": "I could not sign in to my account.", "reference": "I am unable to sign in to my account."}
