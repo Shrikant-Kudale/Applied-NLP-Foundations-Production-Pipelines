@@ -1,0 +1,16 @@
+{
+  "day": 10,
+  "date": "2026-11-10",
+  "topic": "Neural Machine Translation & Multilingual NLP (Indic & Global)",
+  "commit_messages": [
+    "Add Day-10 multilingual and MT evaluation samples",
+    "Implement Unicode script-range language identification",
+    "Add romanized Hindi marker detection and fastText fallback",
+    "Add Indic normalization for nukta forms and joiners",
+    "Implement NLLB translator with forced target language tokens",
+    "Add XLM-RoBERTa cross-lingual mean-pooled encoder",
+    "Add language-grouped translation routing",
+    "Implement BLEU and chrF++ evaluation per language",
+    "Write Day-10 README on multilingual pipelines and metrics"
+  ]
+}
