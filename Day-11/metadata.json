@@ -1,0 +1,16 @@
+{
+  "day": 11,
+  "date": "2026-11-11",
+  "topic": "Extractive Question Answering & Machine Reading Comprehension",
+  "commit_messages": [
+    "Add Day-11 SQuAD-style samples including unanswerable question",
+    "Implement stride-based overlapping tokenization windows",
+    "Add start and end position labeling with CLS fallback",
+    "Add inference feature preparation with offset mapping",
+    "Implement n-best span search over start and end logits",
+    "Add null-score comparison for unanswerable questions",
+    "Add dev-set threshold tuning helper",
+    "Add qa_config.yml with window and threshold settings",
+    "Write Day-11 README on span prediction math"
+  ]
+}
