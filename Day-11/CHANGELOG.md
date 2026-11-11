@@ -6,3 +6,4 @@
 - 2026-11-11T17:05:10+05:30: Add Day-11 SQuAD-style samples including unanswerable question (follow-up 2.1)
 - 2026-11-11T17:47:44+05:30: Implement stride-based overlapping tokenization windows (follow-up 2.2)
 - 2026-11-11T18:39:34+05:30: Add start and end position labeling with CLS fallback (follow-up 2.3)
+- 2026-11-11T21:52:14+05:30: Add inference feature preparation with offset mapping (follow-up 2.4)
