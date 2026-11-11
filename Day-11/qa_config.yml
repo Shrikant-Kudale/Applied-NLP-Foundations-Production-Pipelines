@@ -1,0 +1,7 @@
+model_name: deepset/roberta-base-squad2
+max_length: 384
+stride: 128
+n_best: 20
+max_answer_tokens: 30
+no_answer_threshold: 0.0
+metrics: [exact_match, f1, has_ans_f1, no_ans_accuracy]
