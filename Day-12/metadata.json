@@ -1,0 +1,16 @@
+{
+  "day": 12,
+  "date": "2026-11-12",
+  "topic": "Information Extraction & Structured Schema Parsing",
+  "commit_messages": [
+    "Add Day-12 invoice and email samples",
+    "Define strict Pydantic invoice and email schemas",
+    "Add regex extractors for invoice numbers, orders and amounts",
+    "Add multi-format date normalization",
+    "Add spaCy entity ruler for invoice identifiers",
+    "Implement pronoun-to-organization coreference heuristic",
+    "Add zero-shot NLI intent classification",
+    "Add schema validation with structured error reporting",
+    "Write Day-12 README on layered extraction"
+  ]
+}
