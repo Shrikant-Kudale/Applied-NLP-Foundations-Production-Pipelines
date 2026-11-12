@@ -1,0 +1,3 @@
+{"id": "x-001", "kind": "invoice", "text": "Invoice INV-2026-0412 issued 3 November 2026 by Acme Logistics Ltd. Total amount payable is $12,480.00. Payment is due on 15 December 2026."}
+{"id": "x-002", "kind": "email", "text": "Hi team, this is Meera Joshi (meera.joshi@example.com). Order 4482913 arrived damaged and I paid ₹2,499. Please refund me urgently, I need this resolved by 5 December 2026."}
+{"id": "x-003", "kind": "email", "text": "Globex Corporation shipped our order 7731200 late. They promised delivery last week but it has not arrived. Contact: ops@globex-client.com."}
