@@ -1,0 +1,7 @@
+spacy_model: en_core_web_sm
+zero_shot_model: facebook/bart-large-mnli
+few_shot_note: "For few-shot LLM extraction, pass schema.model_json_schema() in the prompt and validate output with Pydantic; retry once on ValidationError."
+intents: [refund request, order status, invoice query, technical issue, account change]
+validation:
+  strict_extra_fields: true
+  max_retries: 1
