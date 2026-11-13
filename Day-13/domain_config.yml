@@ -1,0 +1,13 @@
+clinical:
+  negation_window_tokens: 6
+  terminators: [but, however, although, except]
+  scispacy_model_note: "Swap en_core_web_sm for en_core_sci_md (scispaCy) in production for UMLS-linked entities."
+financial:
+  model: ProsusAI/finbert
+  max_length: 256
+legal:
+  cue_sets: [obligation, prohibition, permission, condition]
+privacy:
+  frameworks: [HIPAA Safe Harbor 18 identifiers, GDPR Art. 4(5) pseudonymisation]
+  default_mode: mask
+  hash_salt_env: PII_HASH_SALT
