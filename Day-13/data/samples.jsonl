@@ -1,0 +1,5 @@
+{"id": "c-001", "domain": "clinical", "text": "Patient denies chest pain but reports cough. No fever. Mother has diabetes."}
+{"id": "f-001", "domain": "financial", "text": "The company beat quarterly estimates and raised full-year guidance."}
+{"id": "f-002", "domain": "financial", "text": "Regulators opened a probe into accounting practices after the earnings miss."}
+{"id": "l-001", "domain": "legal", "text": "The Supplier shall indemnify the Client against all losses. The Client shall not disclose confidential information."}
+{"id": "p-001", "domain": "privacy", "text": "Contact Rohan Mehta at rohan.m@example.com or +91 98765 43210. Card 4111 1111 1111 1111, MRN: 12345678."}
