@@ -1,0 +1,16 @@
+{
+  "day": 13,
+  "date": "2026-11-13",
+  "topic": "Domain-Specific NLP: Clinical, Legal & Financial Text Mining",
+  "commit_messages": [
+    "Add Day-13 mixed domain samples",
+    "Implement NegEx-style negation window detection",
+    "Add experiencer and temporality attributes for clinical entities",
+    "Add FinBERT sentiment scoring with lexical guardrail",
+    "Implement deontic cue tagging for legal clauses",
+    "Add clause-type cues and TF-IDF risk classifier",
+    "Implement regex PII detection with Luhn validation",
+    "Add NER-based name and location redaction with pseudonymization",
+    "Write Day-13 README on HIPAA and GDPR redaction trade-offs"
+  ]
+}
