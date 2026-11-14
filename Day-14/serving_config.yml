@@ -1,0 +1,11 @@
+model_name: distilbert-base-uncased-finetuned-sst-2-english
+serving_model_file: model.int8.onnx
+labels: [NEGATIVE, POSITIVE]
+max_length: 128
+opset: 17
+intra_op_threads: 4
+max_batch_size: 16
+max_wait_ms: 8
+uvicorn:
+  workers: 2
+  port: 8000
