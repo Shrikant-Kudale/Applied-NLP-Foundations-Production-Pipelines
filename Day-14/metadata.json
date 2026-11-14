@@ -1,0 +1,16 @@
+{
+  "day": 14,
+  "date": "2026-11-14",
+  "topic": "Low-Latency Production NLP: ONNX Export, INT8 Quantization & FastAPI",
+  "commit_messages": [
+    "Add Day-14 serving config and benchmark texts",
+    "Implement ONNX export with dynamic axes",
+    "Add PyTorch to ONNX numerical parity check",
+    "Add INT8 dynamic quantization with per-channel weights",
+    "Add latency percentile and throughput benchmark",
+    "Add FP32 vs INT8 prediction agreement check",
+    "Implement asyncio dynamic batching queue",
+    "Add FastAPI predict and health endpoints",
+    "Add async load test and write Day-14 README"
+  ]
+}
