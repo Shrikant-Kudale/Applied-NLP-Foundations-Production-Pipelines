@@ -1,0 +1,13 @@
+spacy>=3.7
+transformers>=4.40
+sentence-transformers>=3.0
+bertopic>=0.16
+umap-learn>=0.5
+hdbscan>=0.8
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.6
+pyyaml>=6.0
+torch>=2.2
+numpy>=1.26
+scikit-learn>=1.4
