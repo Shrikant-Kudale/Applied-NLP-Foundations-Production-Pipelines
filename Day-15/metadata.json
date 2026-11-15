@@ -1,0 +1,16 @@
+{
+  "day": 15,
+  "date": "2026-11-15",
+  "topic": "End-to-End Capstone: Multilingual Customer Intelligence & Ticket Triage Engine",
+  "commit_messages": [
+    "Add Day-15 multilingual sample tickets and triage config",
+    "Add language detection and PII redaction components",
+    "Add hybrid spaCy and transformer NER component",
+    "Add aspect-based sentiment scoring component",
+    "Add semantic duplicate ticket index",
+    "Add BERTopic trend reporting component",
+    "Implement TriageEngine orchestration with priority and routing",
+    "Add FastAPI triage, duplicates and trends endpoints",
+    "Write Day-15 README and requirements for the capstone"
+  ]
+}
