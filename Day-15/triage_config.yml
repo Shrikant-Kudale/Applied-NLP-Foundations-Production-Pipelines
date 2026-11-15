@@ -1,0 +1,16 @@
+ner_model: dslim/bert-base-NER
+absa_model: cardiffnlp/twitter-roberta-base-sentiment-latest
+embedding_model: sentence-transformers/all-MiniLM-L6-v2
+duplicate_threshold: 0.85
+priority:
+  high_sentiment: -0.6
+  medium_sentiment: -0.25
+queues:
+  billing: Finance-Support
+  delivery: Logistics-Support
+  account: Identity-Support
+  product: Technical-Support
+  support: Customer-Success
+default_queue: General-Support
+topics:
+  min_cluster_size: 3
