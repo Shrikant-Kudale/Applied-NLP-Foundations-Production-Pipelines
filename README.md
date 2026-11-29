@@ -39,21 +39,3 @@ transformer pipelines, domain NLP, low-latency serving and a multilingual enterp
 | 13 | 2026-11-13 | `Day-13/` | Clinical, legal & financial NLP |
 | 14 | 2026-11-14 | `Day-14/` | ONNX, quantization & FastAPI |
 | 15 | 2026-11-15 | `Day-15/` | Multilingual ticket-triage capstone |
-
-Each day folder holds a `README.md` (linguistic/algorithmic explanation, math, latency vs. accuracy, enterprise use cases),
-a `metadata.json`, Python implementations, sample JSONL data and YAML configs.
-
-## Setup
-```bash
-python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-python -m spacy download en_core_web_sm
-```
-
-## Backdated commit history
-`python backdate_commit_pipeline.py` initialises git (branch `main`), asks for min/max commits per day, and creates commits
-dated 2026-11-01 … 2026-11-15 using each day's `metadata.json` messages. Afterwards:
-```bash
-git remote add origin https://github.com/<your-username>/Applied-NLP-Foundations-Production-Pipelines.git
-git push -u origin main
-```
